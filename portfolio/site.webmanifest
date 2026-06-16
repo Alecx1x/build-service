@@ -1,0 +1,11 @@
+{
+  "name": "Anpi — websites & apps",
+  "short_name": "Anpi",
+  "icons": [
+    { "src": "/favicon-180.png", "sizes": "180x180", "type": "image/png" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ],
+  "theme_color": "#8a6cff",
+  "background_color": "#0b0d14",
+  "display": "standalone"
+}
